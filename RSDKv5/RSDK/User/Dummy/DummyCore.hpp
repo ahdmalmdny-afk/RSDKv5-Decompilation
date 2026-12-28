@@ -6,7 +6,7 @@ struct DummyCore : UserCore {
     DummyCore()
     {
         // are sonic mania plus features enabled?
-        values[0]  = false;
+        values[0]  = true ;
         valueCount = 1;
 
 #if !RSDK_AUTOBUILD
